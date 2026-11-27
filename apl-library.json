@@ -1,0 +1,16 @@
+{
+  "name": "random",
+  "version": "1.0.0",
+  "title": "مكتبة random للغة APL",
+  "description": "كلمات عربية إضافية للغة APL (random).",
+  "entry": "random_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "random"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-random"
+}
