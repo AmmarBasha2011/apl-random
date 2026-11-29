@@ -60,5 +60,5 @@ RANDOM_HELP = [
 
 # Import detection
 IMPORT_NAME = "random"
-IMPORT_CHECK = "random\."
+IMPORT_CHECK = r"random\."
 IMPORT_STATEMENT = "import random"
